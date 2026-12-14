@@ -1,0 +1,3 @@
+Words: 3
+Characters: 11
+Original: [rust is fun]
