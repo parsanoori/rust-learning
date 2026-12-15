@@ -1,5 +1,5 @@
 pub fn mark_in_place(_label: &mut String) {
-    todo!()
+    _label.push('!');
 }
 
 #[cfg(test)]
