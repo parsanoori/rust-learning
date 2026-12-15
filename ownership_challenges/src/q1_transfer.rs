@@ -16,7 +16,7 @@ pub fn transfer(_slots: &mut [Option<Job>], _from: usize, _to: usize) -> Result<
     let slots_size = _slots.len();
 
     // validate transfer index
-    if _from < 0 || _from >= slots_size || _to < 0 || _to >= slots_size {
+    if _from >= slots_size || _to >= slots_size {
         return Err(TransferError::OutOfBounds);
     }
 
