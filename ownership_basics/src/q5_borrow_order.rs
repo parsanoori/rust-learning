@@ -1,5 +1,7 @@
 pub fn measure_and_clear(_label: &mut String) -> usize {
-    todo!()
+    let legnth = _label.as_str().len();
+    _label.clear();
+    legnth
 }
 
 #[cfg(test)]
