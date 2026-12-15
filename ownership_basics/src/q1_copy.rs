@@ -1,5 +1,9 @@
+fn next_number(number: u32) -> u32 {
+    number + 1
+}
+
 pub fn original_and_next(_number: u32) -> (u32, u32) {
-    todo!()
+    (_number, next_number(_number))
 }
 
 #[cfg(test)]
