@@ -1,5 +1,7 @@
 pub fn mark_owned(_label: String) -> String {
-    todo!()
+    let mut l = _label;
+    String::push(&mut l, '!');
+    l
 }
 
 #[cfg(test)]
