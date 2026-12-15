@@ -11,9 +11,26 @@
 /// println!("{left} {right}");
 /// ```
 pub fn borrow_pair(
-    _labels: &mut [String],
-    _first: usize,
-    _second: usize,
+    labels: &mut [String],
+    first: usize,
+    second: usize,
 ) -> Option<(&mut String, &mut String)> {
-    todo!()
+    
+    if first == second {
+        return None;
+    }
+
+    let labels_size = labels.len();
+    if first >= labels_size || second >= labels_size {
+        return None;
+    }
+
+    if second > first {
+        let (left, right) = labels.split_at_mut(second);
+        return Some((&mut left[first], &mut right[0]));
+    } else {
+        let (left, right) = labels.split_at_mut(first);
+        return Some((&mut right[0], &mut left[second]));
+    }
+
 }
