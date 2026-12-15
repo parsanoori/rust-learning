@@ -13,10 +13,11 @@ Small programs written while learning Rust. Each folder is its own Cargo project
 | [gcd](gcd/) | Recursion, Euclid-style GCD | ✅ | 25/25 |
 | [good_string](good_string/) | Strings, counting characters, reasoning about a formula | ✅ | 20/20 |
 | [fractions_caclulator](fractions_caclulator/) | Fraction arithmetic, simplification with gcd | ✅ | 3/3 |
+| [ownership_challenges](ownership_challenges/) | Disjoint mutable borrows, lifetimes, mutable iterators, rollback | Ready to solve | [Cargo tests](ownership_challenges/README.md#run-the-tests) |
 
 ## Testing
 
-Each problem folder (except `guessing_game`) has `in/inputN.txt` and `out/outputN.txt` test cases. Run:
+For problems with `in/inputN.txt` and `out/outputN.txt` fixtures, use the repository runner.
 
 ```sh
 ./run_tests.sh                  # all problems

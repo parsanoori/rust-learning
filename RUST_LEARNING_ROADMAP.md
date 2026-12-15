@@ -20,6 +20,8 @@ Work through the [five questions](ownership_basics/README.md) in order. For each
 
 Return to [Line Analyzer](line_analyzer/README.md) when you can explain what the caller keeps in each question and when a shared borrow stops being used. Start by focusing on the function call and the final use of the string. Then check the counts and input formatting against the fixtures.
 
+Continue with [Ownership and borrowing challenges](ownership_challenges/README.md) to practice moving values out of collections, returning references with precise lifetimes, and managing exclusive access across calls.
+
 ## Roadmap
 
 - [ ] **1. Scope, mutability, moves, and borrows.** Finish the five warm-ups, then apply the same rules in Line Analyzer. In follow-up quests, move a `String` into a collection, compare `Copy` with explicit `clone()`, and modify a record through `&mut`.
