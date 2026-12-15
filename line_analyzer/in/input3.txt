@@ -1,1 +1,1 @@
-  rust	 is  fun  
+hello world

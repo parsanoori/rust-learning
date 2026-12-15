@@ -1,3 +1,3 @@
-Words: 0
-Characters: 0
-Original: []
+Words: 3
+Characters: 11
+Original: [I Love Rust]

@@ -1,3 +1,3 @@
-Words: 2
-Characters: 12
-Original: [no newline  ]
+Words: 5
+Characters: 9
+Original: [a b c d e]
