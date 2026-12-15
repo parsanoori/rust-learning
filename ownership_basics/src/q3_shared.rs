@@ -1,5 +1,5 @@
 pub fn is_empty_label(_label: &str) -> bool {
-    todo!()
+    _label.is_empty()
 }
 
 #[cfg(test)]
